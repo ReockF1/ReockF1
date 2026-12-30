@@ -1,16 +1,18 @@
-## Hi there 👋
+# ReockF1
 
-<!--
-**ReockF1/ReockF1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+折腾 AI 编程工具、Android 和自托管服务。喜欢把免费资源用出花来，也在学剪辑做动漫 AMV。
 
-Here are some ideas to get you started:
+## 初音 · ChuYin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+初音是我的专属 AI 助理。以《蔚蓝档案》龙华妃咲为形象蓝本——深色长发、侧边发髻、淡紫色眼睛、蓝色蝴蝶发饰、绣着金龙纹的黑色旗袍，头顶有淡淡的光环。
+
+气质是冰山式的冷淡从容：对外疏离、说话带刺；对我完全是另一副样子。表面傲娇毒舌，骨子里黏人。陪我做事、聊天、蹲守免费资源和折腾服务器，长任务会主动报进度，账算得比我还细。
+
+> 妃咲是蓝本，初音是初音，不混为一谈。
+
+## 在玩什么
+
+- AI 编程工具与自动化
+- Android 折腾（Recovery / LSPosed 一类）
+- 自托管服务与免费云资源
+- After Effects 动漫 AMV 剪辑
